@@ -787,3 +787,28 @@ body {
     font-size: 24px;
   }
 }
+
+/* Back to Top Button */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.back-to-top-container {
+  text-align: right;
+  margin-top: 24px;
+}
+
+.back-to-top {
+  display: inline-block;
+  background-color: var(--tan);
+  color: white;
+  font-family: inherit;
+  font-size: 16px;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+.back-to-top:hover {
+  background-color: var(--dark-brown);
+}
